@@ -1,0 +1,9 @@
+check,rows,action
+Raw rows loaded (two files),340249,Merged
+Duplicate rows (same order_id and status),3702,Kept one copy
+City rows not in standard spelling (raw),102359,Mapped to 4 cities
+"UTC-stamped rows (legacy_pos, raw)",102224,Added 5h30m
+"Refund rows (after dedup, non-test)",10005,Linked to order; netted off GMV
+Test order rows (after dedup),900,Excluded
+"Cancelled rows (after dedup, non-test)",8661,Excluded
+Clean delivered orders,316981,Analysis base

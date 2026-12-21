@@ -1,0 +1,5 @@
+period,experiment_group,orders,gmv,delivery_fee,net_revenue,rider,store,contribution,contribution_after_refunds
+night,control,13589,474.54,25.0,126.99,58.0,70.3,-8.31,-21.29
+night,free_delivery,15754,475.54,0.0,102.26,58.0,70.17,-32.91,-45.78
+day,control,71512,574.03,15.0,138.72,34.81,0.0,96.9,86.46
+day,free_delivery,72871,576.54,15.0,139.25,34.81,0.0,97.44,87.05

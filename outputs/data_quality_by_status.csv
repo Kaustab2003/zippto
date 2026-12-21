@@ -1,0 +1,4 @@
+status,raw_rows,after_dedup,after_test_removal
+CANCELLED,8793,8691,8661
+DELIVERED,321328,317851,316981
+REFUNDED,10128,10005,10005

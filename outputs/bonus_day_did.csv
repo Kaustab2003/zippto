@@ -1,0 +1,2 @@
+metric,control,free_delivery,diff,ci_low,ci_high,p_value
+"DiD: change in day orders, night users minus others",0.038175102930491644,-0.014830508474576272,-0.05300561140506792,-0.11406921526768163,0.008057992457545786,0.08887594453800468

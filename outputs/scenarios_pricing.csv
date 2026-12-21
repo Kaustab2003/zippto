@@ -1,0 +1,3 @@
+scenario,night_orders,per_order_before_store,store_cost_per_order,per_order,total_inr,total_after_refunds_inr
+Everyone pays the night fee (behaves like control),27305.425318151374,61.98528149238331,75.47218093065469,-13.48689943827138,-368265.52538513695,-722643.8308104554
+Everyone gets free night delivery (behaves like treatment),31361.64565361646,37.25838391519627,65.7108374592696,-28.45245354407333,-892315.7660252117,-1295705.301526207
