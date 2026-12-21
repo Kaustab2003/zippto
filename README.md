@@ -1,7 +1,7 @@
 # Zippto Night Owl
 
-- **Live dashboard:** add your Streamlit link here after deploying
-- **Report:** [reports/report.pdf](reports/report.pdf)
+- **Live dashboard:** https://zippto-ytjudutw3h9jevvcuqpmyw.streamlit.app/
+- **Report:** https://drive.google.com/file/d/13QQ5nGmAO0X2O1AJDDFaIlKV8mghWkSC/view?usp=sharing
 - **CFO memo:** [reports/cfo_memo.pdf](reports/cfo_memo.pdf)
 - **12 answers with queries:** [outputs/answer_table.md](outputs/answer_table.md)
 - **AI log:** [AI_LOG.md](AI_LOG.md)
